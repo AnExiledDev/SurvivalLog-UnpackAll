@@ -126,6 +126,19 @@ public class UnpackWatchTests
     }
 
     [Fact]
+    public void A_package_that_joins_the_stack_after_one_was_opened_does_not_hide_that_one()
+    {
+        // Two in the stack, one opened, then a pickup of the same kind lands on the same stack.
+        var watch = new UnpackWatch(started: 2, Bag((First, 2)));
+
+        watch.Observe(pending: 1, Bag((First, 1)), now: 1);
+        watch.Observe(pending: 1, Bag((First, 2)), now: 1.5);
+        watch.Observe(pending: 0, Bag((First, 2)), now: 2);
+
+        Assert.Equal(new WatchStep.Finished(Started: 2, Consumed: 1), watch.Observe(pending: 0, Bag((First, 2)), now: 2 + UnpackWatch.SettleSeconds));
+    }
+
+    [Fact]
     public void The_bag_the_watch_started_from_is_its_own_copy()
     {
         // The watcher fills one dictionary on every look, so the watch must not keep reading the caller's.

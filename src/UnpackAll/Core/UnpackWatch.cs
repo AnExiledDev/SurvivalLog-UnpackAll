@@ -8,7 +8,8 @@ namespace UnpackAll.Core;
 /// package from one that left the queue with the package still in the bag. The game drops an unpack it cannot carry
 /// out without a word, so this is the only way such a press is found out. Used packages are read off the bag: an
 /// unpack takes its package out of the bag when it runs. The bag is counted per stack, by item id, so a package of the
-/// same kind that arrives while the watch runs (a craft, a pickup) is not taken for one that was never opened.
+/// same kind that arrives while the watch runs (a craft, a pickup) is not taken for one that was never opened. Each
+/// stack's lowest count is kept, so a package that joins a stack after one of it was opened does not hide that one.
 /// </summary>
 public sealed class UnpackWatch
 {
@@ -20,6 +21,7 @@ public sealed class UnpackWatch
 
     private readonly int _started;
     private readonly Dictionary<long, int> _bagBefore;
+    private readonly Dictionary<long, int> _lowest;
     private int _lastPending;
     private int _lastConsumed;
     private double? _emptySince;
@@ -30,6 +32,7 @@ public sealed class UnpackWatch
     {
         _started = Math.Max(0, started);
         _bagBefore = new Dictionary<long, int>(bag);
+        _lowest = new Dictionary<long, int>(bag);
         _lastPending = _started;
     }
 
@@ -60,12 +63,22 @@ public sealed class UnpackWatch
         return isChanged ? new WatchStep.Changed(pending, consumed) : Quiet;
     }
 
-    /// <summary>What left the stacks that were there at the start. New stacks, and units added to an old one, count for nothing.</summary>
+    /// <summary>
+    /// What left the stacks that were there at the start, from the lowest each one has been. New stacks, and units added
+    /// to an old one, count for nothing.
+    /// </summary>
     private int UnitsGone(IReadOnlyDictionary<long, int> bag)
     {
         var gone = 0;
 
-        foreach (var (item, before) in _bagBefore) gone += Math.Max(0, before - (bag.TryGetValue(item, out var now) ? now : 0));
+        foreach (var (item, before) in _bagBefore)
+        {
+            var now = bag.TryGetValue(item, out var units) ? units : 0;
+            var lowest = Math.Min(_lowest[item], now);
+
+            _lowest[item] = lowest;
+            gone += Math.Max(0, before - lowest);
+        }
 
         return gone;
     }

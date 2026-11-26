@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.5
+
+- A package that lands on the stack you are opening no longer makes the mod say a package was not opened when it was.
+- Small speed up: the mod checks the frame in a cheaper way.
+- Made for Survival Log 1.1.21671.
+
 ## 0.9.4
 
 - Getting another package of the same kind while packages are being opened (from a craft or a pickup) no longer makes the mod say a package was not opened when it was.
