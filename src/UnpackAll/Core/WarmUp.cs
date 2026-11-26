@@ -31,10 +31,11 @@ public static class WarmUp
 
     private static void WarmWatch()
     {
-        var watch = new UnpackWatch(started: 1, bagUnits: 1);
+        var bag = new Dictionary<long, int> { [1] = 1 };
+        var watch = new UnpackWatch(started: 1, bag);
 
-        watch.Observe(pending: 0, bagUnits: 1, now: 0);
-        watch.Observe(pending: 0, bagUnits: 1, now: UnpackWatch.SettleSeconds);
+        watch.Observe(pending: 0, bag, now: 0);
+        watch.Observe(pending: 0, bag, now: UnpackWatch.SettleSeconds);
         OutcomeMessage.Describe(new WatchStep.Finished(Started: 1, Consumed: 0), isChinese: false);
         OutcomeMessage.Describe(new WatchStep.Finished(Started: 1, Consumed: 0), isChinese: true);
     }

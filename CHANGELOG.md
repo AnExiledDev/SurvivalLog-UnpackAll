@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.4
+
+- Getting another package of the same kind while packages are being opened (from a craft or a pickup) no longer makes the mod say a package was not opened when it was.
+- Made for Survival Log 1.1.21671.
+
 ## 0.9.3
 
 - Clearer wording in the settings and in the messages after Unpack all and Pick up.

@@ -42,7 +42,7 @@
     <AssemblyMetadata Include="ModManager.Description" Value="Unpack all in the inventory's Mods menu unpacks every furniture package in your bag, then the ones on the floor at home, as many as you have free package spots for. You can turn on storages too, and have crafted furniture go straight to the entryway. Pick up in a yard package's click menu puts it back in your bag.&#10;背包界面 Mods 菜单里的「全部拆封」会拆封背包里的所有家具包裹，再拆封家里地上的包裹，数量以家里空余的包裹位为限。也可以开启储物家具，以及让做好的家具直接送到玄关。点击屋外空地上的家具包裹，选「拿起」可以把它放回背包。" />
     <AssemblyMetadata Include="ModManager.Author" Value="AnExiledDev" />
     <AssemblyMetadata Include="ModManager.Category" Value="QualityOfLife" />
-    <AssemblyMetadata Include="ModManager.GameVersion" Value="1.1.20719" />
+    <AssemblyMetadata Include="ModManager.GameVersion" Value="1.1.21671" />
     <AssemblyMetadata Include="ModManager.Settings" Value="Restart" />
     <AssemblyMetadata Include="ModManager.NexusId" Value="58" />
     <AssemblyMetadata Include="ModManager.GitHub" Value="AnExiledDev/SurvivalLog-UnpackAll" />

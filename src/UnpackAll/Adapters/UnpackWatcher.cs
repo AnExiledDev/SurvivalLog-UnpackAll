@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using ExiledToolkit.Game;
 using UnpackAll.Core;
@@ -19,6 +20,8 @@ internal sealed class UnpackWatcher
     private readonly WebPage _page;
     private readonly Action<string> _log;
     private readonly Action<string> _detail;
+
+    private readonly Dictionary<long, int> _bag = new();
 
     private UnpackWatch? _watch;
     private int[] _configIds = Array.Empty<int>();
@@ -43,17 +46,17 @@ internal sealed class UnpackWatcher
 
         if (started <= 0 || _configIds.Length == 0) return;
 
-        if (_game.LookAtStarted(_configIds) is not { } first)
+        if (_game.LookAtStarted(_configIds, _bag) is not { } pending)
         {
             _log("watch: the game could not be read, the started unpacks are not followed");
 
             return;
         }
 
-        _watch = new UnpackWatch(started, first.BagUnits);
+        _watch = new UnpackWatch(started, _bag);
         _nextLook = now + LookEverySeconds;
 
-        _log($"watch: following {started} unpack(s) of config {string.Join(",", _configIds)}, {first.BagUnits} in the bag, {first.Pending} with the character; {_game.QueueLine()}");
+        _log($"watch: following {started} unpack(s) of config {string.Join(",", _configIds)}, {_bag.Values.Sum()} in the bag, {pending} with the character; {_game.QueueLine()}");
     }
 
     public void Tick(double now)
@@ -62,7 +65,7 @@ internal sealed class UnpackWatcher
 
         _nextLook = now + LookEverySeconds;
 
-        if (_game.LookAtStarted(_configIds) is not { } look)
+        if (_game.LookAtStarted(_configIds, _bag) is not { } pending)
         {
             _log("watch: the game could not be read, the watch is dropped");
             _watch = null;
@@ -70,7 +73,7 @@ internal sealed class UnpackWatcher
             return;
         }
 
-        Report(_watch.Observe(look.Pending, look.BagUnits, now));
+        Report(_watch.Observe(pending, _bag, now));
 
         if (_watch.IsFinished) _watch = null;
     }

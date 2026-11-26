@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 
 namespace UnpackAll.Core;
 
@@ -6,7 +7,8 @@ namespace UnpackAll.Core;
 /// Follows the unpacks a press started until none is left with the character, and tells apart an unpack that used its
 /// package from one that left the queue with the package still in the bag. The game drops an unpack it cannot carry
 /// out without a word, so this is the only way such a press is found out. Used packages are read off the bag: an
-/// unpack takes its package out of the bag when it runs.
+/// unpack takes its package out of the bag when it runs. The bag is counted per stack, by item id, so a package of the
+/// same kind that arrives while the watch runs (a craft, a pickup) is not taken for one that was never opened.
 /// </summary>
 public sealed class UnpackWatch
 {
@@ -17,30 +19,30 @@ public sealed class UnpackWatch
     private static readonly WatchStep Quiet = new WatchStep.Quiet();
 
     private readonly int _started;
-    private readonly int _bagUnitsBefore;
+    private readonly Dictionary<long, int> _bagBefore;
     private int _lastPending;
     private int _lastConsumed;
     private double? _emptySince;
 
     /// <param name="started">The unpacks seen in the character's queue right after the press started them.</param>
-    /// <param name="bagUnits">The units of those packages' kinds in the bag at that moment.</param>
-    public UnpackWatch(int started, int bagUnits)
+    /// <param name="bag">The units in each stack of those packages' kinds in the bag at that moment, by item id.</param>
+    public UnpackWatch(int started, IReadOnlyDictionary<long, int> bag)
     {
         _started = Math.Max(0, started);
-        _bagUnitsBefore = Math.Max(0, bagUnits);
+        _bagBefore = new Dictionary<long, int>(bag);
         _lastPending = _started;
     }
 
     public bool IsFinished { get; private set; }
 
     /// <param name="pending">The uses of the started packages' kinds still with the character, waiting or running.</param>
-    /// <param name="bagUnits">The units of those kinds in the bag now.</param>
+    /// <param name="bag">The units in each stack of those kinds in the bag now, by item id.</param>
     /// <param name="now">Seconds on any clock that only moves forward.</param>
-    public WatchStep Observe(int pending, int bagUnits, double now)
+    public WatchStep Observe(int pending, IReadOnlyDictionary<long, int> bag, double now)
     {
         if (IsFinished) return Quiet;
 
-        var consumed = Math.Clamp(_bagUnitsBefore - bagUnits, 0, _started);
+        var consumed = Math.Clamp(UnitsGone(bag), 0, _started);
         var isChanged = pending != _lastPending || consumed != _lastConsumed;
         _lastPending = pending;
         _lastConsumed = consumed;
@@ -56,6 +58,16 @@ public sealed class UnpackWatch
         }
 
         return isChanged ? new WatchStep.Changed(pending, consumed) : Quiet;
+    }
+
+    /// <summary>What left the stacks that were there at the start. New stacks, and units added to an old one, count for nothing.</summary>
+    private int UnitsGone(IReadOnlyDictionary<long, int> bag)
+    {
+        var gone = 0;
+
+        foreach (var (item, before) in _bagBefore) gone += Math.Max(0, before - (bag.TryGetValue(item, out var now) ? now : 0));
+
+        return gone;
     }
 }
 

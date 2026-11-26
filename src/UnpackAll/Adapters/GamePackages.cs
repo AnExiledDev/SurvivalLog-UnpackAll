@@ -298,11 +298,12 @@ internal sealed class GamePackages : IPackageGame
     public IReadOnlyCollection<int> LinedUpConfigs => _linedUpConfigs;
 
     /// <summary>
-    /// One look for the watch over started unpacks: the uses of these kinds still with the character and the units of
-    /// them in the bag. Null when the game cannot be read. The watch looks twice a second, so this builds no list and
-    /// no log line; the kinds are package kinds already, so the bag is counted without asking which items unpack.
+    /// One look for the watch over started unpacks: the uses of these kinds still with the character, returned, and
+    /// the units in each stack of them in the bag, written into bag. Null when the game cannot be read. The watch looks
+    /// twice a second, so this reuses the caller's dictionary and builds no log line; the kinds are package kinds
+    /// already, so the bag is counted without asking which items unpack.
     /// </summary>
-    public StartedLook? LookAtStarted(int[] configIds)
+    public int? LookAtStarted(int[] configIds, Dictionary<long, int> bag)
     {
         try
         {
@@ -318,7 +319,9 @@ internal sealed class GamePackages : IPackageGame
 
             for (var i = 0; i < configIds.Length; i++) pending += actions.CountPendingItemUses(roleId, configIds[i]);
 
-            return new StartedLook(pending, BagUnits(items, roleId, configIds));
+            FillBag(items, roleId, configIds, bag);
+
+            return pending;
         }
         catch (Exception ex)
         {
@@ -328,11 +331,12 @@ internal sealed class GamePackages : IPackageGame
         }
     }
 
-    /// <summary>The units of these kinds in the bag, counted the way ReadBag lists packages.</summary>
-    private static int BagUnits(ItemManager items, long bagId, int[] configIds)
+    /// <summary>The units in each stack of these kinds in the bag, by item id, counted the way ReadBag lists packages.</summary>
+    private static void FillBag(ItemManager items, long bagId, int[] configIds, Dictionary<long, int> bag)
     {
         var held = items.GetItemDataList(bagId);
-        var units = 0;
+
+        bag.Clear();
 
         for (var i = 0; held != null && i < held.Count; i++)
         {
@@ -344,10 +348,8 @@ internal sealed class GamePackages : IPackageGame
 
             if (count <= 0 || item.OwnerId != bagId || Array.IndexOf(configIds, item.ItemConfigId) < 0) continue;
 
-            units += count;
+            bag[item.InstanceId] = bag.TryGetValue(item.InstanceId, out var units) ? units + count : count;
         }
-
-        return units;
     }
 
     /// <summary>What the character's queue holds, as a log line, read only when a line is written.</summary>
@@ -746,4 +748,3 @@ internal sealed class GamePackages : IPackageGame
 }
 
 /// <summary>One look at started unpacks: uses still with the character and units in the bag.</summary>
-internal readonly record struct StartedLook(int Pending, int BagUnits);
