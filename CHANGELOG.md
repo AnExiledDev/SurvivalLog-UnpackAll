@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.6
+
+- Unpack All leaves packages you locked in your bag shut.
+- Made for Survival Log 1.1.22650.
+
 ## 0.9.5
 
 - A package that lands on the stack you are opening no longer makes the mod say a package was not opened when it was.

@@ -8,7 +8,7 @@ Unpacking furniture packages one at a time is slow, and lining up too many fills
 
 [size=5]Main features[/size]
 [list]
-[*][b]Bag first, then the floor, then storages[/b]: packages in your bag are unpacked first, then the ones on the floor at home are picked up and unpacked while spots are left. If you turn on storages in the config, packages in the storages at home you can see go last. Storages are off by default.[/*]
+[*][b]Bag first, then the floor, then storages[/b]: packages in your bag are unpacked first, then the ones on the floor at home are picked up and unpacked while spots are left. If you turn on storages in the config, packages in the storages at home you can see go last. Storages are off by default. Packages you locked in your bag are skipped.[/*]
 [*][b]Never more than fits[/b]: only as many unpacks as your home has free package spots for. The rest stay where they are.[/*]
 [*][b]Works like the Use button[/b]: each unpack is the same action as the inventory's Use button, so it takes the same time and has the same checks.[/*]
 [*][b]Your queued actions stay[/b]: unpacks join the end of the queue, so your own actions run first.[/*]
@@ -40,7 +40,7 @@ The mod adds no data of its own to your save, but the unpacks are real: packages
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.1.21671. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.1.22650. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 or newer. Unpack All does not load without it. It draws the Mods menu, shows the message after a press as a toast and applies settings changed on the Mod Manager's Mods screen without a restart.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -75,7 +75,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-UnpackAll
 
 [size=5]主要功能[/size]
 [list]
-[*][b]先背包，再地上，最后储物家具[/b]：先拆封背包里的包裹，还有空位时再捡起家里地上的包裹一起拆封。在配置中开启储物家具后，最后还会拆封家里可见储物家具中的包裹。储物家具默认关闭。[/*]
+[*][b]先背包，再地上，最后储物家具[/b]：先拆封背包里的包裹，还有空位时再捡起家里地上的包裹一起拆封。在配置中开启储物家具后，最后还会拆封家里可见储物家具中的包裹。储物家具默认关闭。背包里锁定的包裹会被跳过。[/*]
 [*][b]绝不超出空位[/b]：排进队列的拆封数量不超过家里空余的包裹位，其余的原地不动。[/*]
 [*][b]和「使用」按钮一样[/b]：每次拆封都和背包界面「使用」按钮是同一个动作，用时和检查都一样。[/*]
 [*][b]保留你排好的行动[/b]：拆封加在队列末尾，你自己排的行动先执行。[/*]
@@ -106,7 +106,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-UnpackAll
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.1.21671。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.1.22650。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 或更新版本。没有它本模组不会加载。它提供 Mods 菜单，把按下后的提示显示为弹出通知，并让在 Mod Manager 的「模组」界面改动的设置无需重启即可生效。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]

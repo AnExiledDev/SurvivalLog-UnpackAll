@@ -449,7 +449,8 @@ internal sealed class GamePackages : IPackageGame
         {
             var item = held[i];
 
-            if (item == null || item.ItemCount <= 0 || item.OwnerId != bagId || UnpackAction(config, item.ItemConfigId) == null) continue;
+            // A package the player locked is left shut, as the game's bulk actions leave locked items alone.
+            if (item == null || item.ItemCount <= 0 || item.OwnerId != bagId || item.Locked || UnpackAction(config, item.ItemConfigId) == null) continue;
 
             packages.Add(new Package(item.InstanceId, item.ItemConfigId, item.ItemCount));
         }

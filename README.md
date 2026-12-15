@@ -6,7 +6,7 @@ Unpacking furniture packages one at a time is slow, and lining up more unpacks t
 
 ## Features
 
-- **Bag first, then the floor, then storages**: packages in your bag are unpacked first. If spots are left over, packages on the floor inside your home are picked up into your bag and unpacked as well. If spots are still left after that and `IncludeStorages` is on, packages in the storages at home you can see are moved into your bag and unpacked, as long as their stack fits the spots left. This last step is off until you turn it on in the config.
+- **Bag first, then the floor, then storages**: packages in your bag are unpacked first. If spots are left over, packages on the floor inside your home are picked up into your bag and unpacked as well. If spots are still left after that and `IncludeStorages` is on, packages in the storages at home you can see are moved into your bag and unpacked, as long as their stack fits the spots left. This last step is off until you turn it on in the config. Packages you locked in your bag are skipped.
 - **Never more than fits**: only as many unpacks are lined up as your home has free package spots, so every one of them can run and the queue bar never fills with unpacks that would fail. The rest stay where they are.
 - **Works like the Use button**: each unpack is the same action the inventory's Use button lines up, so it takes the same time and has the same checks as using a package yourself. Like the Use button, it sends your character to the nearest package point first.
 - **Your queued actions stay**: unpacks join the end of your character's action queue, so actions you queued yourself run first.
@@ -70,7 +70,7 @@ There is no setting and no key for Pick up.
 
 ## Requirements
 
-- Survival Log 1.1.21671. Built for this version, so a game update can break it until the mod is updated.
+- Survival Log 1.1.22650. Built for this version, so a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.19.0 or newer. Unpack All does not load without it. It draws the Mods menu, shows the message after a press as a toast and applies settings changed on the Mod Manager's Mods screen without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
