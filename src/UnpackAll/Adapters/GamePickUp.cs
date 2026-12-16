@@ -218,7 +218,7 @@ internal sealed class GamePickUp : IPickUpGame
         var hour = world._GameTimeManager?.GetHour() ?? 0;
         var timeLeft = life <= 0 ? -1 : HoursPerDay * life;
 
-        if (!items.TryAddItemToBag(ownerId, itemConfigId, 1, hour, timeLeft, 0, 1f, null, 0, null, null, 0, 0, false, false, false, false, 0)) return null;
+        if (!items.TryAddItemToBag(ownerId, itemConfigId, 1, hour, timeLeft, 0, 1f, null, 0, null, null, 0, 0, false, false, false, false, 0, 0, false)) return null;
 
         var itemId = GrownStack(Stacks(items, ownerId, itemConfigId), before);
 

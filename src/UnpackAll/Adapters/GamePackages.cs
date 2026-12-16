@@ -502,9 +502,9 @@ internal sealed class GamePackages : IPackageGame
     /// <summary>
     /// Packages in the home's storages: every visible furniture with a bag on the home map, as the game's list
     /// gives them (AgentManager.GetFurnituresWithBag), less the ones the cost pool leaves out (locked storages and the
-    /// bins of a brew barrel, shredder, compressor, dye vat or greenhouse), the drone hub and drones, whose bags hold
-    /// trade cargo, and the neighbour gift basket and the door box, which the game treats apart. A storage that cannot
-    /// be read is skipped. Each package's storage is kept for the move.
+    /// bins of machines such as a brew barrel, shredder, dye vat, greenhouse or feed mill), the drone hub and drones,
+    /// whose bags hold trade cargo, and the neighbour gift basket and the door box, which the game treats apart. A
+    /// storage that cannot be read is skipped. Each package's storage is kept for the move.
     /// </summary>
     private IReadOnlyList<Package> ReadStorages(AgentManager agents, ItemManager items, ConfigManager config)
     {

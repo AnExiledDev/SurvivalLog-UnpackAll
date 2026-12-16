@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.7
+
+- Made for Survival Log 1.2.24311.
+
 ## 0.9.6
 
 - Unpack All leaves packages you locked in your bag shut.
