@@ -389,7 +389,7 @@ internal sealed class GamePackages : IPackageGame
         _hasPressPoint = false;
         _pressPoint = null;
 
-        if (world == null || config == null || agents == null || role == null || !IsAfterDisaster(world)) return new PackageRead.NoGame();
+        if (world == null || config == null || agents == null || role == null) return new PackageRead.NoGame();
 
         var items = world._ItemManager;
         var actions = world._ActionManager;
@@ -418,7 +418,7 @@ internal sealed class GamePackages : IPackageGame
     }
 
     /// <summary>
-    /// False in the prologue, before the disaster. This is the game's test (SceneRatManager.IsPostDisaster reads
+    /// False before the disaster. Unpacking works then too; only picking up yard packages waits for it. This is the game's test (SceneRatManager.IsPostDisaster reads
     /// the same field), done here without the game's singleton lookup.
     /// </summary>
     internal static bool IsAfterDisaster(BattleLogicWorld world) => world._GameTimeManager?.WorldStateType == WorldStateType.PostDisaster;

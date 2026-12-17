@@ -22,7 +22,7 @@ internal sealed class FakeGame : IPackageGame
     /// <summary>A package picked up off the floor gets a new id in the bag: the floor id plus this.</summary>
     public const long BagIdOffset = 1000;
 
-    /// <summary>The title screen, a loading save or the prologue: there is no game to unpack in.</summary>
+    /// <summary>The title screen or a loading save: there is no game to unpack in.</summary>
     public bool IsNoGame { get; set; }
 
     public string? NotReadyReason { get; set; }

@@ -14,7 +14,7 @@ public abstract record PackageRead
 
     public sealed record NotReady(Phrase Reason) : PackageRead;
 
-    /// <summary>There is no game to unpack in: the title screen, a save still loading, or the prologue.</summary>
+    /// <summary>There is no game to unpack in: the title screen or a save still loading.</summary>
     public sealed record NoGame : PackageRead;
 }
 

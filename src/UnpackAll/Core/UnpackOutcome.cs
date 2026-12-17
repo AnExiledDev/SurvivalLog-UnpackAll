@@ -9,7 +9,7 @@ public abstract record UnpackOutcome
     {
     }
 
-    /// <summary>No game to unpack in (title screen, loading, prologue); the press is ignored.</summary>
+    /// <summary>No game to unpack in (title screen, loading); the press is ignored.</summary>
     public sealed record NoGame : UnpackOutcome;
 
     public sealed record NotReady(Phrase Reason) : UnpackOutcome;

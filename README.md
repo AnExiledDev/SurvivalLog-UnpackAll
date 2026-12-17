@@ -21,13 +21,13 @@ Unpack All adds no data of its own to your save. The unpacks are real: packages 
 
 ## Hotkeys
 
-No key is set by default: **Unpack all** in the Mods menu does the unpacking. To unpack with a key as well, set `UnpackKey` in the config. A set key works anywhere in a loaded game past the prologue, but not on the title screen, in the prologue, or while you are typing in a text box.
+No key is set by default: **Unpack all** in the Mods menu does the unpacking. To unpack with a key as well, set `UnpackKey` in the config. A set key works anywhere in a loaded game, before or after the disaster, but not on the title screen or while you are typing in a text box.
 
 ## The Mods menu
 
 The mod adds a **Mods** button (a four-square icon) to the toolbar on the bag side of the inventory screen, between the game's discard and sort buttons. Click it to open a small menu with **Unpack all**, which starts an unpack (and shows the unpack key next to it, if you set one). Esc or a click anywhere else closes the menu, and the game's hotkeys are held back while it is open so Esc closes only the menu.
 
-On the inventory the Unpack all entry only shows on the bag's item tab, and not in the prologue. The same Mods button is also in the bag panel of the workbench, stove, ration press, greenhouse, drone hub, brewing barrel, dye vat, rat cage, material rack and shop screens (not the shredder or the drone trade). There it unpacks only what is in your bag, since the floor and storages are left alone while a station screen is open. Other mods that use the same Mods menu list their own entries in it, so you get one button for all of them. When no mod has an entry to show, the button is hidden.
+On the inventory the Unpack all entry only shows on the bag's item tab. The same Mods button is also in the bag panel of the workbench, stove, ration press, greenhouse, drone hub, brewing barrel, dye vat, rat cage, material rack and shop screens (not the shredder or the drone trade). There it unpacks only what is in your bag, since the floor and storages are left alone while a station screen is open. Other mods that use the same Mods menu list their own entries in it, so you get one button for all of them. When no mod has an entry to show, the button is hidden.
 
 The Unpack all entry, its tooltip and the messages follow the game's language, English or Simplified Chinese, and switch within a second when you change it. The shared Mods button and its tooltip stay in English. The game's refusal reasons are shown as the game words them.
 
@@ -66,7 +66,7 @@ There is no setting and no key for Pick up.
 - If your bag is too heavy or full for a storage stack, it stays in its storage and the message says so.
 - The game picks up a floor stack whole. When packages stack and a floor stack holds more packages than the spots left, all of it comes into your bag. As many as you have spots for are unpacked, and the message says how many are waiting in your bag for the next press.
 - A floor package the game refuses to unpack once it is in your bag stays in your bag, and its spot stays free until your next press.
-- Starting a batch never throws away actions you queued. If the game is ever set to clear the action queue when a new action starts, and you have actions queued, a press does nothing and says "Finish or cancel your queued actions first."
+- Starting a batch never throws away actions you queued. Before the disaster the game clears the action queue when a new action starts, so if you have actions queued then, a press does nothing and says "Finish or cancel your queued actions first."
 
 ## Requirements
 
@@ -95,7 +95,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.unpackall.cfg`, created the
 
 Tested on Survival Log 1.1.20151 with BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Unpack All 0.9.8 started`, followed by `unpack key None`, `storages off` and `crafted furniture to the entryway off`. The same lines, plus every press (what was in the bag, on the floor and in storages, the free spots, each unpack lined up) and how each batch ended, are in `BepInEx\unpack-all.log`, which survives restarts.
+Check `BepInEx\LogOutput.log` for `===== Unpack All 0.9.9 started`, followed by `unpack key None`, `storages off` and `crafted furniture to the entryway off`. The same lines, plus every press (what was in the bag, on the floor and in storages, the free spots, each unpack lined up) and how each batch ended, are in `BepInEx\unpack-all.log`, which survives restarts.
 
 If Unpack all does not show in the Mods menu, make sure the inventory's item tab is open on the bag side. If a press says it cannot unpack right now, the rest of the message and the log say why. If storage packages are not taken, check that `IncludeStorages` is `true` in the config and that no storage, workbench, shop or trade window is open.
 

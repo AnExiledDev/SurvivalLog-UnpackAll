@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.9
+
+- Unpack All works before the disaster too. Before, pressing it then did nothing.
+
 ## 0.9.8
 
 - Made for Survival Log 1.2.24330.
