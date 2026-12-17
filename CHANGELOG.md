@@ -2,7 +2,9 @@
 
 ## 0.9.9
 
+- **Warning:** needs Exiled's Toolkit 0.19.0 or newer. Update the Toolkit first.
 - Unpack All works before the disaster too. Before, pressing it then did nothing.
+- Made for Survival Log 1.2.24402.
 
 ## 0.9.8
 
