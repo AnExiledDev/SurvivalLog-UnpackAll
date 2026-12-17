@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.8
+
+- Made for Survival Log 1.2.24330.
+- Unpack All leaves the bins of the feed grinder and bar counter from Survival Log 1.2 alone, like the other machine bins. The README and CONFIG now say so.
+
 ## 0.9.7
 
 - Made for Survival Log 1.2.24311.

@@ -16,7 +16,7 @@ The value is a Unity key name, for example `F11`, `Insert` or `Keypad5`. With `N
 | --- | --- | --- |
 | `IncludeStorages` | `false` | When `true`, packages in your storages at home are unpacked too, after the bag and the floor. A stack only comes out of a storage if your free package spots can take the whole stack. Nothing is taken while a storage, workbench, shop or trade window is open. `false`, the default, leaves your storages alone. |
 
-Locked storages, the drone hub and drones, the neighbour gift basket, the door box, and the bins of a brew barrel, shredder, compressor, dye vat or greenhouse are never touched. A storage stack that holds more packages than your free spots stays in its storage until you have room for all of it.
+Locked storages, the drone hub and drones, the neighbour gift basket, the door box, and the bins of a brew barrel, shredder, compressor, dye vat, greenhouse, feed grinder or bar counter are never touched. A storage stack that holds more packages than your free spots stays in its storage until you have room for all of it.
 
 ## Furniture
 

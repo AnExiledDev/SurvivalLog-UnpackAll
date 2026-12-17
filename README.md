@@ -35,7 +35,7 @@ The Unpack all entry, its tooltip and the messages follow the game's language, E
 
 Each press reads your bag, the floor at home, your storages at home (when `IncludeStorages` is on) and your home's free package spots. Packages in the bag get spots first. Then, if you are at home, floor packages are picked up while spots are left, and the ones that arrive in your bag get the remaining spots. Then, with `IncludeStorages` on, the storage stacks that together fill the most of the spots still left are moved into your bag, whole, the same way a click moves them with the storage open, and they get the spots that remain. Wave loot on the floor is left for the game's drone.
 
-Storages means the storages at home you can see. Locked storages, the drone hub and drones, the neighbour gift basket, the door box, and the bins of a brew barrel, shredder, compressor, dye vat or greenhouse are left alone. A package the game would refuse to unpack stays in its storage.
+Storages means the storages at home you can see. Locked storages, the drone hub and drones, the neighbour gift basket, the door box, and the bins of a brew barrel, shredder, compressor, dye vat, greenhouse, feed grinder or bar counter are left alone. A package the game would refuse to unpack stays in its storage.
 
 Nothing is taken out of a storage while a storage, workbench, shop or trade window is open, so close it and press again. Your own bag being open is fine. If the mod cannot tell which windows are open, it takes nothing out of storages and the message says to see the log.
 
@@ -70,7 +70,7 @@ There is no setting and no key for Pick up.
 
 ## Requirements
 
-- Survival Log 1.2.24311. Built for this version, so a game update can break it until the mod is updated.
+- Survival Log 1.2.24330. Built for this version, so a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.19.0 or newer. Unpack All does not load without it. It draws the Mods menu, shows the message after a press as a toast and applies settings changed on the Mod Manager's Mods screen without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -95,7 +95,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.unpackall.cfg`, created the
 
 Tested on Survival Log 1.1.20151 with BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Unpack All 0.9.3 started`, followed by `unpack key None`, `storages off` and `crafted furniture to the entryway off`. The same lines, plus every press (what was in the bag, on the floor and in storages, the free spots, each unpack lined up) and how each batch ended, are in `BepInEx\unpack-all.log`, which survives restarts.
+Check `BepInEx\LogOutput.log` for `===== Unpack All 0.9.8 started`, followed by `unpack key None`, `storages off` and `crafted furniture to the entryway off`. The same lines, plus every press (what was in the bag, on the floor and in storages, the free spots, each unpack lined up) and how each batch ended, are in `BepInEx\unpack-all.log`, which survives restarts.
 
 If Unpack all does not show in the Mods menu, make sure the inventory's item tab is open on the bag side. If a press says it cannot unpack right now, the rest of the message and the log say why. If storage packages are not taken, check that `IncludeStorages` is `true` in the config and that no storage, workbench, shop or trade window is open.
 
