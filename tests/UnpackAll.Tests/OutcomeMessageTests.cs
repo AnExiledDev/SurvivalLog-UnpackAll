@@ -158,6 +158,7 @@ public class OutcomeMessageTests
     {
         Assert.Equal("1 unpack ended without opening its package, see BepInEx/unpack-all.log.", OutcomeMessage.Describe(new WatchStep.Finished(Started: 1, Consumed: 0)));
         Assert.Equal("2 of 3 unpacks ended without opening their packages, see BepInEx/unpack-all.log.", OutcomeMessage.Describe(new WatchStep.Finished(Started: 3, Consumed: 1)));
+        Assert.Equal("1 of 3 unpacks ended without opening its package, see BepInEx/unpack-all.log.", OutcomeMessage.Describe(new WatchStep.Finished(Started: 3, Consumed: 2)));
     }
 
     [Fact]
