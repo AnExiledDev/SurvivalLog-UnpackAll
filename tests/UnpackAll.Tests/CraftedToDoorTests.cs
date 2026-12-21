@@ -68,7 +68,8 @@ public class CraftedToDoorTests
     public void The_toast_counts_what_was_sent()
     {
         Assert.Null(CraftedToDoor.Message(0, isChinese: false));
-        Assert.Equal(Texts.SentOneToDoor.En, CraftedToDoor.Message(1, isChinese: false));
+        Assert.Equal("1 crafted furniture package sent to the entryway. Remember to install it.", CraftedToDoor.Message(1, isChinese: false));
+        Assert.Equal("1 件做好的家具包裹已送到玄关，记得去安装。", CraftedToDoor.Message(1, isChinese: true));
         Assert.StartsWith("3 crafted furniture packages", CraftedToDoor.Message(3, isChinese: false));
         Assert.StartsWith("3 件", CraftedToDoor.Message(3, isChinese: true));
     }

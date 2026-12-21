@@ -35,14 +35,10 @@ public static class Texts
     /// <summary>Why Pick up is greyed out away from home.</summary>
     public static readonly Phrase NotAtHome = new("you are not at home", "你不在家");
 
-    public static readonly Phrase SentOneToDoor = new(
-        "1 crafted furniture package sent to the entryway. Remember to install it.",
-        "1 件做好的家具包裹已送到玄关，记得去安装。");
-
     /// <summary>{0} is the number of packages sent.</summary>
-    public static readonly Phrase SentToDoor = new(
-        "{0} crafted furniture packages sent to the entryway. Remember to install them.",
-        "{0} 件做好的家具包裹已送到玄关，记得去安装。");
+    public static readonly Counted SentToDoor = new(
+        new("{0} crafted furniture package sent to the entryway. Remember to install it.", "{0} 件做好的家具包裹已送到玄关，记得去安装。"),
+        new("{0} crafted furniture packages sent to the entryway. Remember to install them.", "{0} 件做好的家具包裹已送到玄关，记得去安装。"));
 
     /// <summary>The entry in the game's click menu on a furniture package in the yard.</summary>
     public static readonly Phrase PickUpLabel = new("Pick up", "拿起");
@@ -153,7 +149,7 @@ public static class Texts
 
     public static IReadOnlyList<Phrase> All { get; } = new[]
     {
-        MenuLabel, MenuTitle, Failed, NoWorld, NoHome, ReadFailed, CheckFailed, NoReasonGiven, QueueRefused, NotAtHome, SentOneToDoor, SentToDoor,
+        MenuLabel, MenuTitle, Failed, NoWorld, NoHome, ReadFailed, CheckFailed, NoReasonGiven, QueueRefused, NotAtHome,
         PickUpLabel, PickUpTip, NoBagForm, BeingMoved, PickUpGone, PickUpNoRoom, PickUpFailed, PickUpFailedKept, PickedIntoBag,
         PickedIntoShoppingBag, NoLongerRefundable, PickUpError,
     };

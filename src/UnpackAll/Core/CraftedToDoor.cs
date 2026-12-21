@@ -32,10 +32,5 @@ public static class CraftedToDoor
     }
 
     /// <summary>The toast after a craft sent packages to the entryway, or null when none went.</summary>
-    public static string? Message(int sent, bool isChinese) => sent switch
-    {
-        <= 0 => null,
-        1 => Texts.SentOneToDoor.Pick(isChinese),
-        _ => string.Format(Texts.SentToDoor.Pick(isChinese), sent),
-    };
+    public static string? Message(int sent, bool isChinese) => sent <= 0 ? null : Texts.SentToDoor.Say(isChinese, sent);
 }
