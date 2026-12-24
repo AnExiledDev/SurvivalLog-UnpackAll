@@ -29,7 +29,7 @@ The mod adds a **Mods** button (a four-square icon) to the toolbar on the bag si
 
 On the inventory the Unpack all entry only shows on the bag's item tab. The same Mods button is also in the bag panel of the workbench, stove, ration press, greenhouse, drone hub, brewing barrel, dye vat, rat cage, material rack and shop screens (not the shredder or the drone trade). There it unpacks only what is in your bag, since the floor and storages are left alone while a station screen is open. Other mods that use the same Mods menu list their own entries in it, so you get one button for all of them. When no mod has an entry to show, the button is hidden.
 
-The Unpack all entry, its tooltip and the messages follow the game's language, English or Simplified Chinese, and switch within a second when you change it. The shared Mods button and its tooltip stay in English. The game's refusal reasons are shown as the game words them.
+The Unpack all entry, its tooltip and the messages follow the game's language and switch within a second when you change it: English, Chinese, Korean, Japanese, Russian or French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting. The shared Mods button and its tooltip stay in English. The game's refusal reasons are shown as the game words them.
 
 ## How it works
 
@@ -70,7 +70,7 @@ There is no setting and no key for Pick up.
 
 ## Requirements
 
-- Survival Log 1.2.24510. Built for this version, so a game update can break it until the mod is updated.
+- Survival Log 1.2.24806. Built for this version, so a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.38.0 or newer. Unpack All does not load without it. It draws the Mods menu, shows the message after a press as a toast and applies settings changed on the Mod Manager's Mods screen without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -93,7 +93,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.unpackall.cfg`, created the
 
 ## Troubleshooting
 
-Tested on Survival Log 1.1.20151 with BepInEx `6.0.0-be.788`.
+Tested on Survival Log 1.2.24806 with BepInEx `6.0.0-be.788`.
 
 Check `BepInEx\LogOutput.log` for `===== Unpack All 0.9.9 started`, followed by `unpack key None`, `storages off` and `crafted furniture to the entryway off`. The same lines, plus every press (what was in the bag, on the floor and in storages, the free spots, each unpack lined up) and how each batch ended, are in `BepInEx\unpack-all.log`, which survives restarts.
 

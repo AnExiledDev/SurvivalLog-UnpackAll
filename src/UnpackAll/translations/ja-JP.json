@@ -1,0 +1,377 @@
+{
+  "format": 1,
+  "language": "ja-JP",
+  "name": "日本語",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "UnpackAll.Texts.MenuLabel": {
+      "en": "Unpack all",
+      "zh": "全部拆封",
+      "text": "すべて開封"
+    },
+    "UnpackAll.Texts.MenuTitle": {
+      "en": "Unpack every package in your bag, then the ones on the floor at home, as many as you have free package spots for",
+      "zh": "拆封背包里的所有包裹，再拆封家里地上的包裹，数量以空余的包裹位为限",
+      "text": "バッグの中のパッケージをすべて開封し、次に家の床にあるものを開封します。開封するのはパッケージ置き場の空きの数までです"
+    },
+    "UnpackAll.Texts.Source": {
+      "en": "Unpack All",
+      "zh": "一键拆封",
+      "text": "Unpack All"
+    },
+    "UnpackAll.Texts.Failed": {
+      "en": "Unpack All ran into an error. See BepInEx/unpack-all.log.",
+      "zh": "全部拆封出错了，详见 BepInEx/unpack-all.log。",
+      "text": "Unpack Allでエラーが発生しました。BepInEx/unpack-all.logを確認してください。"
+    },
+    "UnpackAll.Texts.NoWorld": {
+      "en": "the game world is not loaded",
+      "zh": "游戏世界尚未加载",
+      "text": "ゲームの世界が読み込まれていません"
+    },
+    "UnpackAll.Texts.NoHome": {
+      "en": "your home is not loaded",
+      "zh": "你的家尚未加载",
+      "text": "家が読み込まれていません"
+    },
+    "UnpackAll.Texts.ReadFailed": {
+      "en": "the mod could not read the game, see BepInEx/unpack-all.log",
+      "zh": "无法读取游戏数据，详见 BepInEx/unpack-all.log",
+      "text": "MODがゲームの情報を読み取れませんでした。BepInEx/unpack-all.logを確認してください"
+    },
+    "UnpackAll.Texts.CheckFailed": {
+      "en": "the mod could not check if the package can be used, see BepInEx/unpack-all.log",
+      "zh": "无法检查包裹能否使用，详见 BepInEx/unpack-all.log",
+      "text": "パッケージを使えるかどうかをMODが確認できませんでした。BepInEx/unpack-all.logを確認してください"
+    },
+    "UnpackAll.Texts.NoReasonGiven": {
+      "en": "the game would not allow it",
+      "zh": "游戏不允许这样做",
+      "text": "ゲームが許可しませんでした"
+    },
+    "UnpackAll.Texts.QueueRefused": {
+      "en": "the game would not add it to the action queue",
+      "zh": "游戏无法将它加入行动队列",
+      "text": "ゲームの行動キューに追加できませんでした"
+    },
+    "UnpackAll.Texts.NotAtHome": {
+      "en": "you are not at home",
+      "zh": "你不在家",
+      "text": "家にいません"
+    },
+    "UnpackAll.Texts.SentToDoor.One": {
+      "en": "{0} crafted furniture package sent to the entryway. Remember to install it.",
+      "zh": "{0} 件做好的家具包裹已送到玄关，记得去安装。",
+      "text": "作った家具パッケージ{0}個を玄関に送りました。忘れずに設置してください。"
+    },
+    "UnpackAll.Texts.SentToDoor.Many": {
+      "en": "{0} crafted furniture packages sent to the entryway. Remember to install them.",
+      "zh": "{0} 件做好的家具包裹已送到玄关，记得去安装。",
+      "text": "作った家具パッケージ{0}個を玄関に送りました。忘れずに設置してください。",
+      "counts": {
+        "other": "作った家具パッケージ{0}個を玄関に送りました。忘れずに設置してください。"
+      }
+    },
+    "UnpackAll.Texts.PickUpLabel": {
+      "en": "Pick up",
+      "zh": "拿起",
+      "text": "拾う"
+    },
+    "UnpackAll.Texts.PickUpTip": {
+      "en": "Put it back in your bag. A bought package can't be returned to the shop after this.",
+      "zh": "放回背包。买来的包裹之后无法再退货。",
+      "text": "バッグに戻します。買ったパッケージは、このあとショップに返品できなくなります。"
+    },
+    "UnpackAll.Texts.NoBagForm": {
+      "en": "it can't go in a bag",
+      "zh": "它无法放进背包",
+      "text": "バッグに入れられないものです"
+    },
+    "UnpackAll.Texts.BeingMoved": {
+      "en": "it is being moved or installed",
+      "zh": "它正在搬动或安装",
+      "text": "移動中か設置中です"
+    },
+    "UnpackAll.Texts.PickUpGone": {
+      "en": "That package is no longer there.",
+      "zh": "这个包裹已经不在了。",
+      "text": "そのパッケージはもうそこにありません。"
+    },
+    "UnpackAll.Texts.PickUpNoRoom": {
+      "en": "No room for the package: your bag can't carry it and the shopping bags are full. It stays in the yard.",
+      "zh": "没有地方放这个包裹：背包装不下，购物袋也满了。包裹留在屋外空地上。",
+      "text": "パッケージを入れる場所がありません。バッグには入らず、買い物袋もいっぱいです。パッケージは庭に残ります。"
+    },
+    "UnpackAll.Texts.PickUpFailed": {
+      "en": "The package could not be taken from the yard, so it stays there. See BepInEx/unpack-all.log.",
+      "zh": "无法从屋外空地拿走这个包裹，它留在原处。详见 BepInEx/unpack-all.log。",
+      "text": "庭からパッケージを取れなかったため、そのまま残っています。BepInEx/unpack-all.logを確認してください。"
+    },
+    "UnpackAll.Texts.PickUpFailedKept": {
+      "en": "The package could not be taken from the yard, and the mod could not take back the one it put in your bag or shopping bag, so you may have it twice. See BepInEx/unpack-all.log.",
+      "zh": "无法从屋外空地拿走这个包裹，已放进背包或购物袋的那一个也没能取回，所以你可能会有两个。详见 BepInEx/unpack-all.log。",
+      "text": "庭からパッケージを取れず、バッグか買い物袋に入れた分もMODが取り消せませんでした。そのため、同じパッケージが2個あるかもしれません。BepInEx/unpack-all.logを確認してください。"
+    },
+    "UnpackAll.Texts.PickedIntoBag": {
+      "en": "Package put back in your bag.",
+      "zh": "包裹已放回背包。",
+      "text": "パッケージをバッグに戻しました。"
+    },
+    "UnpackAll.Texts.PickedIntoShoppingBag": {
+      "en": "Your bag can't carry the package, so it went into a shopping bag in the living room.",
+      "zh": "背包装不下，包裹已放进客厅的购物袋。",
+      "text": "パッケージがバッグに入らないため、リビングの買い物袋に入れました。"
+    },
+    "UnpackAll.Texts.NoLongerRefundable": {
+      "en": "It can no longer be returned to the shop.",
+      "zh": "它已无法再退货。",
+      "text": "もうショップに返品できません。"
+    },
+    "UnpackAll.Texts.PickUpError": {
+      "en": "Pick up ran into an error. See BepInEx/unpack-all.log.",
+      "zh": "拿起时出错了，详见 BepInEx/unpack-all.log。",
+      "text": "拾うときにエラーが発生しました。BepInEx/unpack-all.logを確認してください。"
+    },
+    "UnpackAll.Texts.CantUnpackNow": {
+      "en": "Can't unpack right now: {0}.",
+      "zh": "现在无法拆封：{0}。",
+      "text": "今は開封できません：{0}。"
+    },
+    "UnpackAll.Texts.AlreadyUnpacking.One": {
+      "en": "Already unpacking {0} package. Press again once it is done.",
+      "zh": "正在拆封 {0} 个包裹，拆完后再按一次。",
+      "text": "すでにパッケージ{0}個を開封中です。終わったらもう一度押してください。"
+    },
+    "UnpackAll.Texts.AlreadyUnpacking.Many": {
+      "en": "Already unpacking {0} packages. Press again once they are done.",
+      "zh": "正在拆封 {0} 个包裹，拆完后再按一次。",
+      "text": "すでにパッケージ{0}個を開封中です。終わったらもう一度押してください。",
+      "counts": {
+        "other": "すでにパッケージ{0}個を開封中です。終わったらもう一度押してください。"
+      }
+    },
+    "UnpackAll.Texts.QueueBusy": {
+      "en": "Finish or cancel your queued actions first.",
+      "zh": "请先完成或取消排队中的行动。",
+      "text": "先にキューの作業を終えるか、キャンセルしてください。"
+    },
+    "UnpackAll.Texts.NothingAnywhere": {
+      "en": "No packages in your bag, on the floor or in storages at home.",
+      "zh": "背包、家里地上和储物家具中都没有包裹。",
+      "text": "バッグにも、家の床や収納にもパッケージがありません。"
+    },
+    "UnpackAll.Texts.NothingInBagOrOnFloor": {
+      "en": "No packages in your bag or on the floor at home.",
+      "zh": "背包和家里地上都没有包裹。",
+      "text": "バッグにも家の床にもパッケージがありません。"
+    },
+    "UnpackAll.Texts.CouldNotStart": {
+      "en": "Could not start unpacking, see BepInEx/unpack-all.log.",
+      "zh": "无法开始拆封，详见 BepInEx/unpack-all.log。",
+      "text": "開封を始められませんでした。BepInEx/unpack-all.logを確認してください。"
+    },
+    "UnpackAll.Texts.Unpacking.One": {
+      "en": "Unpacking {0} package.",
+      "zh": "正在拆封 {0} 个包裹。",
+      "text": "パッケージ{0}個を開封しています。"
+    },
+    "UnpackAll.Texts.Unpacking.Many": {
+      "en": "Unpacking {0} packages.",
+      "zh": "正在拆封 {0} 个包裹。",
+      "text": "パッケージ{0}個を開封しています。",
+      "counts": {
+        "other": "パッケージ{0}個を開封しています。"
+      }
+    },
+    "UnpackAll.Texts.NothingUnpacked": {
+      "en": "Nothing unpacked.",
+      "zh": "没有拆封任何包裹。",
+      "text": "何も開封していません。"
+    },
+    "UnpackAll.Texts.Dropped.One": {
+      "en": "The game took {0} unpack off the queue before it started, see BepInEx/unpack-all.log.",
+      "zh": "{0} 个在开始前被游戏移出了队列，详见 BepInEx/unpack-all.log。",
+      "text": "開封{0}件が、始まる前にゲームのキューから外されました。BepInEx/unpack-all.logを確認してください。"
+    },
+    "UnpackAll.Texts.Dropped.Many": {
+      "en": "The game took {0} unpacks off the queue before they started, see BepInEx/unpack-all.log.",
+      "zh": "{0} 个在开始前被游戏移出了队列，详见 BepInEx/unpack-all.log。",
+      "text": "開封{0}件が、始まる前にゲームのキューから外されました。BepInEx/unpack-all.logを確認してください。",
+      "counts": {
+        "other": "開封{0}件が、始まる前にゲームのキューから外されました。BepInEx/unpack-all.logを確認してください。"
+      }
+    },
+    "UnpackAll.Texts.NoSpot": {
+      "en": "{0} left because your home has no free package spots.",
+      "zh": "{0} 个未拆：家里没有空余的包裹位。",
+      "text": "家のパッケージ置き場に空きがないため、{0}個が残りました。"
+    },
+    "UnpackAll.Texts.FloorRefused.One": {
+      "en": "{0} left on the floor because your bag can't carry it.",
+      "zh": "{0} 个留在地上：背包装不下。",
+      "text": "バッグに入らないため、{0}個を床に残しました。"
+    },
+    "UnpackAll.Texts.FloorRefused.Many": {
+      "en": "{0} left on the floor because your bag can't carry them.",
+      "zh": "{0} 个留在地上：背包装不下。",
+      "text": "バッグに入らないため、{0}個を床に残しました。",
+      "counts": {
+        "other": "バッグに入らないため、{0}個を床に残しました。"
+      }
+    },
+    "UnpackAll.Texts.StorageRefused.One": {
+      "en": "{0} left in storages because your bag can't carry it.",
+      "zh": "{0} 个留在储物家具中：背包装不下。",
+      "text": "バッグに入らないため、{0}個を収納に残しました。"
+    },
+    "UnpackAll.Texts.StorageRefused.Many": {
+      "en": "{0} left in storages because your bag can't carry them.",
+      "zh": "{0} 个留在储物家具中：背包装不下。",
+      "text": "バッグに入らないため、{0}個を収納に残しました。",
+      "counts": {
+        "other": "バッグに入らないため、{0}個を収納に残しました。"
+      }
+    },
+    "UnpackAll.Texts.FloorAway.One": {
+      "en": "{0} is on the floor at home. Go home to pick it up.",
+      "zh": "{0} 个在家里地上：回家后才能捡起。",
+      "text": "{0}個が家の床にあります。拾うには家に戻ってください。"
+    },
+    "UnpackAll.Texts.FloorAway.Many": {
+      "en": "{0} are on the floor at home. Go home to pick them up.",
+      "zh": "{0} 个在家里地上：回家后才能捡起。",
+      "text": "{0}個が家の床にあります。拾うには家に戻ってください。",
+      "counts": {
+        "other": "{0}個が家の床にあります。拾うには家に戻ってください。"
+      }
+    },
+    "UnpackAll.Texts.StorageAway.One": {
+      "en": "{0} is in storages at home. Go home to unpack it.",
+      "zh": "{0} 个在家里的储物家具中：回家后才能拆封。",
+      "text": "{0}個が家の収納にあります。開封するには家に戻ってください。"
+    },
+    "UnpackAll.Texts.StorageAway.Many": {
+      "en": "{0} are in storages at home. Go home to unpack them.",
+      "zh": "{0} 个在家里的储物家具中：回家后才能拆封。",
+      "text": "{0}個が家の収納にあります。開封するには家に戻ってください。",
+      "counts": {
+        "other": "{0}個が家の収納にあります。開封するには家に戻ってください。"
+      }
+    },
+    "UnpackAll.Texts.StorageBehindPanel": {
+      "en": "{0} left in storages because a window is open. Close it and press again.",
+      "zh": "{0} 个留在储物家具中：请关闭打开的界面后再按一次。",
+      "text": "ウィンドウが開いているため、{0}個を収納に残しました。閉じてからもう一度押してください。"
+    },
+    "UnpackAll.Texts.StorageUnchecked": {
+      "en": "{0} left in storages because the mod could not check for open windows, see BepInEx/unpack-all.log.",
+      "zh": "{0} 个留在储物家具中：无法检查是否有打开的界面，详见 BepInEx/unpack-all.log。",
+      "text": "開いているウィンドウがあるかどうかをMODが確認できなかったため、{0}個を収納に残しました。BepInEx/unpack-all.logを確認してください。"
+    },
+    "UnpackAll.Texts.StorageTooBig": {
+      "en": "{0} left in storages because the stack is bigger than your free package spots.",
+      "zh": "{0} 个留在储物家具中：一组包裹超过了空余的包裹位。",
+      "text": "スタックの数がパッケージ置き場の空きより多いため、{0}個を収納に残しました。"
+    },
+    "UnpackAll.Texts.Unusable": {
+      "en": "{0} can't be unpacked right now.",
+      "zh": "{0} 个现在无法拆封。",
+      "text": "{0}個は今は開封できません。"
+    },
+    "UnpackAll.Texts.UnusableBecause": {
+      "en": "{0} can't be unpacked right now: {1}.",
+      "zh": "{0} 个现在无法拆封：{1}。",
+      "text": "{0}個は今は開封できません：{1}。"
+    },
+    "UnpackAll.Texts.BroughtFromBoth": {
+      "en": "Picked up {0} from the floor and took {1} from storages",
+      "zh": "从地上捡起 {0} 个，并从储物家具取出 {1} 个",
+      "text": "床から{0}個拾い、収納から{1}個取り出しました"
+    },
+    "UnpackAll.Texts.BroughtFromFloor": {
+      "en": "Picked up {0} from the floor",
+      "zh": "从地上捡起 {0} 个",
+      "text": "床から{0}個拾いました"
+    },
+    "UnpackAll.Texts.BroughtFromStorages": {
+      "en": "Took {1} from storages",
+      "zh": "从储物家具取出 {1} 个",
+      "text": "収納から{1}個取り出しました"
+    },
+    "UnpackAll.Texts.BroughtWaiting.One": {
+      "en": "{1}. {0} is waiting in your bag.",
+      "zh": "{1}，{0} 个在背包里等待拆封。",
+      "text": "{1}。{0}個がバッグの中で待機中です。"
+    },
+    "UnpackAll.Texts.BroughtWaiting.Many": {
+      "en": "{1}. {0} are waiting in your bag.",
+      "zh": "{1}，{0} 个在背包里等待拆封。",
+      "text": "{1}。{0}個がバッグの中で待機中です。",
+      "counts": {
+        "other": "{1}。{0}個がバッグの中で待機中です。"
+      }
+    },
+    "UnpackAll.Texts.BroughtAll": {
+      "en": "{0}.",
+      "zh": "{0}。",
+      "text": "{0}。"
+    },
+    "UnpackAll.Texts.AllUnused.One": {
+      "en": "{0} unpack ended without opening its package, see BepInEx/unpack-all.log.",
+      "zh": "{0} 次拆封结束时没有打开包裹，详见 BepInEx/unpack-all.log。",
+      "text": "開封{0}件が、パッケージを開けないまま終わりました。BepInEx/unpack-all.logを確認してください。"
+    },
+    "UnpackAll.Texts.AllUnused.Many": {
+      "en": "{0} unpacks ended without opening their packages, see BepInEx/unpack-all.log.",
+      "zh": "{0} 次拆封结束时没有打开包裹，详见 BepInEx/unpack-all.log。",
+      "text": "開封{0}件が、パッケージを開けないまま終わりました。BepInEx/unpack-all.logを確認してください。",
+      "counts": {
+        "other": "開封{0}件が、パッケージを開けないまま終わりました。BepInEx/unpack-all.logを確認してください。"
+      }
+    },
+    "UnpackAll.Texts.SomeUnused.One": {
+      "en": "{0} of {1} unpacks ended without opening its package, see BepInEx/unpack-all.log.",
+      "zh": "{1} 次拆封中有 {0} 次结束时没有打开包裹，详见 BepInEx/unpack-all.log。",
+      "text": "開封{1}件のうち{0}件が、パッケージを開けないまま終わりました。BepInEx/unpack-all.logを確認してください。"
+    },
+    "UnpackAll.Texts.SomeUnused.Many": {
+      "en": "{0} of {1} unpacks ended without opening their packages, see BepInEx/unpack-all.log.",
+      "zh": "{1} 次拆封中有 {0} 次结束时没有打开包裹，详见 BepInEx/unpack-all.log。",
+      "text": "開封{1}件のうち{0}件が、パッケージを開けないまま終わりました。BepInEx/unpack-all.logを確認してください。",
+      "counts": {
+        "other": "開封{1}件のうち{0}件が、パッケージを開けないまま終わりました。BepInEx/unpack-all.logを確認してください。"
+      }
+    },
+    "UnpackAll.Texts.CantPickUp": {
+      "en": "Can't pick up this package: {0}.",
+      "zh": "无法拿起这个包裹：{0}。",
+      "text": "このパッケージは拾えません：{0}。"
+    },
+    "UnpackAll.about.Name": {
+      "en": "Unpack All",
+      "zh": "一键拆封",
+      "text": "Unpack All"
+    },
+    "UnpackAll.about.Description": {
+      "en": "Unpack all in the inventory's Mods menu unpacks every furniture package in your bag, then the ones on the floor at home, as many as you have free package spots for. You can turn on storages too, and have crafted furniture go straight to the entryway. Pick up in a yard package's click menu puts it back in your bag.",
+      "zh": "背包界面 Mods 菜单里的「全部拆封」会拆封背包里的所有家具包裹，再拆封家里地上的包裹，数量以家里空余的包裹位为限。也可以开启储物家具，以及让做好的家具直接送到玄关。点击屋外空地上的家具包裹，选「拿起」可以把它放回背包。",
+      "text": "バッグ画面のMODメニューにある「すべて開封」で、バッグの中の家具パッケージをすべて開封し、次に家の床にあるものを開封します。開封するのはパッケージ置き場の空きの数までです。収納の中も対象にしたり、作った家具をそのまま玄関に送ったりする設定もあります。庭のパッケージをクリックして出るメニューの「拾う」で、バッグに戻せます。"
+    },
+    "UnpackAll.config.Controls.UnpackKey": {
+      "en": "A key that unpacks the packages in your bag, then the ones on the floor at home, as many as you have free package spots for. If IncludeStorages is true, packages in your storages at home go last. No key is set by default, since Unpack all in the inventory's Mods menu does the same thing. The key does nothing while you are typing in a text box.",
+      "zh": "按下此键先拆封背包里的包裹，再拆封家里地上的包裹，数量以空余的包裹位为限。IncludeStorages 设为 true 时，最后还会拆封家里储物家具中的包裹。默认不绑定按键，因为背包界面 Mods 菜单里的「全部拆封」也能做到。在文本框中输入文字时，此键不起作用。",
+      "text": "バッグの中のパッケージを開封し、次に家の床にあるものを開封するキーです。開封するのはパッケージ置き場の空きの数までです。IncludeStoragesがtrueなら、最後に家の収納にあるパッケージも開封します。バッグ画面のMODメニューにある「すべて開封」で同じことができるため、デフォルトではキーが設定されていません。テキストボックスに入力している間は効きません。"
+    },
+    "UnpackAll.config.Furniture.CraftedToDoor": {
+      "en": "When true, every furniture package you craft at a workbench goes straight to the entryway, like the result window's Unpack to Entryway button. A package that an open Aid Platform commission asks for stays a package. When the entryway is full, the rest stay in your bag. False, the default, leaves crafted packages in your bag, since this setting moves your things without a click.",
+      "zh": "设为 true 时，在工作台做好的家具包裹会直接送到玄关，和结果界面的「拆到玄关」按钮一样。救助平台上未完成的委托需要的包裹会保留为包裹。玄关放满后，其余的包裹留在背包里。设为 false（默认）则做好的包裹留在背包里，因为开启后会在你没有点击时移动你的物品。",
+      "text": "trueにすると、作業台で作った家具パッケージはすべてそのまま玄関に送られます。結果ウィンドウの「玄関に開封」ボタンと同じです。救助プラットフォームで受付中の依頼に必要なパッケージは、開封せずに残します。玄関がいっぱいになると、残りはバッグに残ります。デフォルトのfalseでは、作ったパッケージはバッグに残ります。この設定をオンにすると、クリックしなくても持ち物が動くためです。"
+    },
+    "UnpackAll.config.Unpack.IncludeStorages": {
+      "en": "When true, packages in your storages at home are unpacked too, after the bag and the floor. A stack only comes out of a storage if your free package spots can take the whole stack. Nothing is taken while a storage, workbench, shop or trade window is open. False, the default, leaves your storages alone.",
+      "zh": "设为 true 时，拆完背包和家里地上的包裹后，还会拆封家里储物家具中的包裹。储物家具里的一组包裹只有能全部放进空余的包裹位时，才会整组移进背包。开着储物、工作台、商店或交易界面时不会取出任何东西。设为 false（默认）则不动储物家具。",
+      "text": "trueにすると、バッグと床の次に、家の収納にあるパッケージも開封します。スタックは、全部がパッケージ置き場の空きに収まるときだけ収納から取り出します。収納、作業台、ショップ、取引のウィンドウが開いている間は何も取り出しません。デフォルトのfalseでは、収納には触れません。"
+    }
+  }
+}
