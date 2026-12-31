@@ -29,7 +29,7 @@ The mod adds a **Mods** button (a four-square icon) to the toolbar on the bag si
 
 On the inventory the Unpack all entry only shows on the bag's item tab. The same Mods button is also in the bag panel of the workbench, stove, ration press, greenhouse, drone hub, brewing barrel, dye vat, rat cage, material rack and shop screens (not the shredder or the drone trade). There it unpacks only what is in your bag, since the floor and storages are left alone while a station screen is open. Other mods that use the same Mods menu list their own entries in it, so you get one button for all of them. When no mod has an entry to show, the button is hidden.
 
-The Unpack all entry, its tooltip and the messages follow the game's language and switch within a second when you change it: English, Chinese, Korean, Japanese, Russian or French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting. The shared Mods button and its tooltip stay in English. The game's refusal reasons are shown as the game words them.
+The Unpack all entry, its tooltip and the messages follow the game's language and switch within a second when you change it: English, Chinese, Korean, Japanese, Russian, French or Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting. The shared Mods button and its tooltip stay in English. The game's refusal reasons are shown as the game words them.
 
 ## How it works
 
@@ -95,7 +95,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.unpackall.cfg`, created the
 
 Tested on Survival Log 1.2.24806 with BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Unpack All 0.9.12 started`, followed by `unpack key None`, `storages off` and `crafted furniture to the entryway off`. The same lines, plus every press (what was in the bag, on the floor and in storages, the free spots, each unpack lined up) and how each batch ended, are in `BepInEx\unpack-all.log`, which survives restarts.
+Check `BepInEx\LogOutput.log` for `===== Unpack All 0.9.13 started`, followed by `unpack key None`, `storages off` and `crafted furniture to the entryway off`. The same lines, plus every press (what was in the bag, on the floor and in storages, the free spots, each unpack lined up) and how each batch ended, are in `BepInEx\unpack-all.log`, which survives restarts.
 
 If Unpack all does not show in the Mods menu, make sure the inventory's item tab is open on the bag side. If a press says it cannot unpack right now, the rest of the message and the log say why. If storage packages are not taken, check that `IncludeStorages` is `true` in the config and that no storage, workbench, shop or trade window is open.
 
